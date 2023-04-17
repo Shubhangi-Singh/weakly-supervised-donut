@@ -1,4 +1,5 @@
 # PoC on weak supervision for Donut training:
+### Author: Damiano Fassina
 
 ## Description:
 
@@ -38,3 +39,7 @@ Finally, I created a function that takes in input a doc_id and displays all the 
 ConvNext seems to be doing a great job in finding useless pages, rarely however discarding intent pages. This could be resolved by penalising this kind of classification (penalising false positives instead of false negatives, i.e. better to miss a useless page rather than discarding an intent page). Right now ConvNext never misses a useless pages, but sometimes it labels at useless an intent page. Or at least that is what seems to me by visual inspection. 
 
 Visual inspection also confirms that BERT can distinguish in which page(s) is present changeofaddress and which pages have instead text related to mandates intent. In this way the labels are much better than metadata ones, and this is also automated, with the needing of a very small amount of human labelling.
+
+
+## Usage:
+Metadata labels (noisy/inaccurate) cleaning to improve performance of the final classifier (Donut or LayoutLM)
