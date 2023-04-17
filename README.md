@@ -29,6 +29,15 @@ On the dataframe sampled above, I performed inference with the ConvNext model th
 
 From the silver table, I now consider only the HL (human labelled) data. And, from those, only the ones labelled with either changeofaddress or mandates. These are 2208 pages. I used these to fine-tune BERT for text classification. I used the words from textract (properly cleaned) to fine-tune BERT to recognise changeofaddress or mandates. The 2208 human labelled pages were split in 1766 train, 221 val and 221 test images (80-10-10% split). Basically a binary text classifier is trained.
 
+|metrics| value |
+| :---: | :---: | 
+|training pages |1766|
+|validation pages |221|
+|test pages |221|
+|epochs number |10|
+|validation accuracy |0.977|
+|test accuracy |0.986|
+
 
 ### Phase 4: BERT inference
 
